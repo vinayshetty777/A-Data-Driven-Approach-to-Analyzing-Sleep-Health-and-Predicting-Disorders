@@ -1,0 +1,6 @@
+,Sleep Duration,Sleep Duration,Quality of Sleep,Quality of Sleep,Stress Level,Stress Level,Physical Activity Level,Physical Activity Level,Heart Rate,Heart Rate,Daily Steps,Daily Steps
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Cluster,,,,,,,,,,,,
+0,7.61,0.55,8.06,0.73,4.26,1.05,63.33,18.56,67.99,2.61,6956.96,1165.79
+1,6.07,0.08,6.0,0.0,8.0,0.0,88.24,7.16,75.0,0.0,10000.0,0.0
+2,6.37,0.36,6.03,0.68,7.12,0.84,40.0,8.94,73.57,4.04,5443.69,1049.15
