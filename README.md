@@ -1,23 +1,21 @@
 Sleep Disorder Prediction Using Machine Learning
 Overview
 
-This project analyzes lifestyle and health-related data to predict potential sleep disorders using machine learning. The goal is to identify key contributing factors and build a reliable model that supports early screening and awareness of sleep health risks.
+This project applies machine learning techniques to lifestyle and health-related data to predict potential sleep disorders. The workflow includes data preprocessing, exploratory analysis, model development, evaluation, and interpretation of key factors that influence sleep health.
 
 Features
 
-End-to-end data science workflow
+Complete end-to-end data science pipeline
 
-Data cleaning and preprocessing
+Preprocessing and cleaning of health and lifestyle variables
 
-Exploratory data analysis
+Exploratory data analysis and feature engineering
 
-Feature engineering
-
-Model training and comparison
+Model training and comparison across multiple algorithms
 
 Evaluation using accuracy, confusion matrix, and classification report
 
-Insight into top predictive factors
+Identification of key predictors such as sleep duration, BMI, and stress level
 
 Technologies Used
 
@@ -33,26 +31,29 @@ Scikit-learn
 
 Dataset
 
-The dataset includes demographic, physiological, and behavioral variables such as age, gender, BMI category, sleep duration, heart rate, stress level, daily steps, and occupation.
-(Replace this line with your dataset reference if needed.)
+The dataset used in this project is:
+Sleep_health_and_lifestyle_dataset.csv
+It contains demographic, lifestyle, and physiological variables used to classify sleep disorder risk.
 
-Models Implemented
+Main Code File
 
-Logistic Regression
+The primary code implementation is located in:
+main.ipynb
+This notebook contains all steps including data loading, preprocessing, model training, evaluation, and visualizations.
 
-Decision Tree Classifier
+Output Files
 
-Random Forest Classifier
+All other files included in the repository are generated outputs, such as:
 
-Random Forest achieved the best performance and provided clear feature importance insights.
+Preprocessed datasets
 
-Key Results
+Model evaluation reports
 
-High model accuracy using Random Forest
+Visualizations
 
-Stress level, BMI, and sleep duration are major predictors
+Exported results
 
-Strong interpretability through feature importance rankings
+Final project PDFs
 
 How to Run
 
@@ -61,12 +62,11 @@ Install required libraries:
 pip install pandas numpy scikit-learn matplotlib
 
 
-Place the dataset in your working directory.
+Ensure Sleep_health_and_lifestyle_dataset.csv is in the working directory.
 
-Run the main notebook or Python script to preprocess data, train models, and view results.
+Open and run main.ipynb to reproduce analysis and results.
 
 Project Structure
-/data         → Dataset  
-/notebooks    → Analysis and modeling  
-/src          → Processing and model scripts  
-/output       → Generated results and reports  
+/main.ipynb                        → Main code notebook  
+/Sleep_health_and_lifestyle_dataset.csv   → Dataset  
+/outputs/                          → Generated results and files  
